@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conecta Bairro | Guia Comercial Moderno</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo-gradient">Conecta<span>Bairro</span></div>
+            <nav class="tabs-container">
+                <button class="tab-link active" data-tab="todos">Ver Todos</button>
+                <button class="tab-link" data-tab="pequenos">Pequenos Negócios</button>
+                <button class="tab-link" data-tab="grandes">Grandes Empresas</button>
+                <button class="tab-link btn-gradient" data-tab="cadastrar">Divulgar Meu Comercio</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        
+        <section id="todos" class="tab-panel active">
+            <div class="hero-section">
+                <h2 class="title-gradient">Comércio Local</h2>
+                <p class="subtitle">Descubra os melhores estabelecimentos e serviços bem perto de você.</p>
+            </div>
+            <div class="cards-grid" id="grid-todos"></div>
+        </section>
+
+        <section id="pequenos" class="tab-panel">
+            <div class="hero-section">
+                <h2 class="title-gradient">Negócios de Bairro</h2>
+                <p class="subtitle">Fortaleça a economia local apoiando pequenos produtores e autônomos.</p>
+            </div>
+            <div class="cards-grid" id="grid-pequenos"></div>
+        </section>
+
+        <section id="grandes" class="tab-panel">
+            <div class="hero-section">
+                <h2 class="title-gradient">Grandes Marcas</h2>
+                <p class="subtitle">As principais redes, grandes mercados e centros comerciais da região.</p>
+            </div>
+            <div class="cards-grid" id="grid-grandes"></div>
+        </section>
+
+        <section id="cadastrar" class="tab-panel">
+            <div class="hero-section">
+                <h2 class="title-gradient">Impulsione suas Vendas</h2>
+                <p class="subtitle">Preencha o formulário abaixo e coloque seu comércio no mapa do bairro hoje mesmo.</p>
+            </div>
+            
+            <div class="glass-form-container">
+                <form id="formCadastro">
+                    <div class="grid-inputs">
+                        <div class="input-box">
+                            <label for="nome">Nome do Negócio</label>
+                            <input type="text" id="nome" placeholder="Ex: Hamburgueria Artanal 105" required>
+                        </div>
+                        <div class="input-box">
+                            <label for="porte">Tipo de Empresa</label>
+                            <select id="porte" required>
+                                <option value="pequeno">Pequeno Comércio / Autônomo</option>
+                                <option value="grande">Grande Empresa / Franquia</option>
+                            </select>
+                        </div>
+                        <div class="input-box">
+                            <label for="contato">WhatsApp / Telefone</label>
+                            <input type="text" id="contato" placeholder="Ex: (11) 99999-8888" required>
+                        </div>
+                        <div class="input-box">
+                            <label for="endereco">Endereço</label>
+                            <input type="text" id="endereco" placeholder="Ex: Rua das Palmeiras, 72 - Bairro Alto" required>
+                        </div>
+                        <div class="input-box full-row">
+                            <label for="descricao">O que você oferece? (Breve descrição)</label>
+                            <textarea id="descricao" placeholder="Ex: Hambúrgueres defumados na brasa, batata frita crocante e milkshakes artesanais. Entregamos em todo o bairro!" maxlength="250" required></textarea>
+                        </div>
+                        <div class="input-box full-row">
+                            <button type="submit" class="btn-submit-gradient">Cadastrar Agora</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+    </main>
+    <div id="comercioModal" class="modal-overlay">
+        <div class="modal-glass">
+            <button class="modal-close" id="fecharModal">&times;</button>
+            <div class="modal-layout">
+                <div class="modal-img-container">
+                    <img id="modalFoto" src="" alt="Foto do Comércio">
+                </div>
+                <div class="modal-info">
+                    <span id="modalBadge" class="badge"></span>
+                    <h2 id="modalTitulo" class="title-gradient">Nome do Comercio</h2>
+                    <p id="modalDescricao" class="modal-desc">Descrição detalhada aqui...</p>
+                    <div class="modal-details">
+                        <p id="modalEndereco">📍 Endereço</p>
+                        <p id="modalContato">📞 Contato</p>
+                    </div>
+                    <a id="modalWhatsBtn" href="#" target="_blank" class="btn-submit-gradient btn-whats">Falar no WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script> </body>
+</html>
+
+    <script src="script.js"></script>
+</body>
+</html>
